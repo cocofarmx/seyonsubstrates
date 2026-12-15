@@ -1,6 +1,6 @@
 // Enquiry form handler: validates the request and emails it through Resend.
 // Needs the RESEND_API_KEY environment variable (added by the Resend integration on Vercel).
-// Optional: ENQUIRY_TO (default seyonsubstrates@gmail.com), ENQUIRY_FROM (a sender on a domain verified in Resend).
+// Optional: ENQUIRY_TO (default seyonsubstrates@gmail.com), ENQUIRY_FROM (default website@seyonsubstrates.com; the domain is verified in Resend).
 
 const LIMITS = { name: 200, company: 200, email: 200, country: 100, quantity: 100, port: 200, message: 3000, lang: 10 };
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -49,7 +49,7 @@ module.exports = async (req, res) => {
       method: 'POST',
       headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        from: process.env.ENQUIRY_FROM || 'Seyon Website <onboarding@resend.dev>',
+        from: process.env.ENQUIRY_FROM || 'Seyon Website <website@seyonsubstrates.com>',
         to: [process.env.ENQUIRY_TO || 'seyonsubstrates@gmail.com'],
         reply_to: f.email,
         subject: `Enquiry: ${f.company || f.name}${f.country ? ` (${f.country})` : ''}`,
