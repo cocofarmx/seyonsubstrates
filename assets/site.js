@@ -63,6 +63,29 @@
     });
   }
 
+  // Real-time 3D hero, loaded after the page is ready and only where WebGL works
+  var hero = document.getElementById('hero3d');
+  if (hero) {
+    var gl = false;
+    try { var c = document.createElement('canvas'); gl = !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) {}
+    if (gl) {
+      var go = function () { import('/assets/hero3d.js').then(function (m) { m.start(hero); }).catch(function () {}); };
+      if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 1500 }); else setTimeout(go, 300);
+    }
+  }
+
+  // Subtle 3D tilt on cards (mouse and pen only)
+  if (matchMedia('(hover: hover) and (pointer: fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('[data-tilt]').forEach(function (card) {
+      card.addEventListener('pointermove', function (e) {
+        var r = card.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+        card.style.transform = 'perspective(900px) rotateX(' + (-y * 7).toFixed(2) + 'deg) rotateY(' + (x * 7).toFixed(2) + 'deg) translateY(-3px)';
+      });
+      card.addEventListener('pointerleave', function () { card.style.transform = ''; });
+    });
+  }
+
   // Enquiry form
   var form = document.getElementById('enquiry');
   if (form) {
