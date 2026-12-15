@@ -10,7 +10,8 @@
   // WhatsApp button and links: only point at WhatsApp once a number is set
   var wa = (body.getAttribute('data-whatsapp') || '').replace(/\D/g, '');
   if (wa) {
-    var waUrl = 'https://wa.me/' + wa;
+    var waText = body.getAttribute('data-msg-wa') || '';
+    var waUrl = 'https://wa.me/' + wa + (waText ? '?text=' + encodeURIComponent(waText) : '');
     document.querySelectorAll('#wa-fab, a[href="https://wa.me/"]').forEach(function (a) {
       a.href = waUrl; a.target = '_blank'; a.rel = 'noopener';
     });
@@ -66,12 +67,14 @@
   var form = document.getElementById('enquiry');
   if (form) {
     var status = document.getElementById('form-status');
+    var loadedAt = Date.now();
     var btn = form.querySelector('button[type="submit"]');
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var data = {};
       new FormData(form).forEach(function (v, k) { data[k] = String(v).trim(); });
       data.lang = lang;
+      data.ts = loadedAt;
       status.textContent = form.getAttribute('data-msg-sending');
       btn.disabled = true;
       fetch('/api/enquiry', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })

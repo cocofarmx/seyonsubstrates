@@ -238,6 +238,7 @@ ROWS = [
  'Seyon Substrates는 인도 타밀나두 다라푸람에서 직접 가공한 코코넛 껍질로 5kg 압축 코코피트 블록을 만듭니다. FOB 및 CIF, 컨테이너 단위.',
  'Seyon Substrates maakt geperste cocopeat-blokken van 5 kg in Dharapuram, Tamil Nadu, India, van kokosbolsters die we zelf verwerken. FOB en CIF, volle containers.'),
 ('Seyon Substrates · Pure cocopeat from our own husk','Seyon Substrates · Sustrato de coco puro de nuestra propia cáscara','Seyon Substrates · كوكوبيت نقي من قشورنا نحن','Seyon Substrates · 직접 가공한 껍질로 만든 순수 코코피트','Seyon Substrates · Pure cocopeat uit onze eigen bolsters'),
+('Hi Seyon, I am interested in your 5 kg cocopeat blocks.','Hola Seyon, me interesan sus bloques de sustrato de coco de 5 kg.','مرحباً Seyon، أنا مهتم بكتل الكوكوبيت بوزن 5 كغ.','안녕하세요 Seyon, 5kg 코코피트 블록에 관심이 있습니다.','Hallo Seyon, ik heb interesse in uw cocopeat-blokken van 5 kg.'),
 ]
 
 if __name__ == '__main__':
