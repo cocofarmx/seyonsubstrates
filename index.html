@@ -15,8 +15,10 @@
 <meta property="og:description" content="Seyon Substrates makes compressed 5 kg cocopeat blocks in Dharapuram, Tamil Nadu, India, from coconut husk we process ourselves. FOB and CIF, full container loads.">
 <meta property="og:image" content="https://seyonsubstrates.com/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/inter-latin-400-normal.woff2) format("woff2")}@font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/inter-latin-500-normal.woff2) format("woff2")}@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/inter-latin-600-normal.woff2) format("woff2")}@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/inter-latin-700-normal.woff2) format("woff2")}</style>
+
 <style>
 body{margin:0;background:#0E1A14}
 a{color:#D2AE62}a:hover{color:#F6E3A8}
@@ -166,16 +168,6 @@ header img:first-child{height:60px!important}header img:last-child{height:44px!i
 
   </div>
 </div>
-<script>
-document.getElementById('enquiry').addEventListener('submit', function (e) {
-  e.preventDefault();
-  var f = new FormData(this), lines = [];
-  [['Name','name'],['Company','company'],['Email','email'],['Country','country'],['Quantity','quantity'],['Destination port','port'],['Message','message']].forEach(function (p) {
-    var v = (f.get(p[1]) || '').toString().trim(); if (v) lines.push(p[0] + ': ' + v);
-  });
-  var subject = 'Sample / quote request' + (f.get('company') ? ' - ' + f.get('company') : '');
-  window.location.href = 'mailto:export@seyonsubstrates.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
-});
-</script>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
