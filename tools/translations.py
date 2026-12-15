@@ -209,7 +209,7 @@ ROWS = [
 ('Contact','Contacto','تواصل معنا','연락처','Contact'),
 ('Request a sample.','Solicite una muestra.','اطلب عينة.','샘플을 요청하세요.','Vraag een monster aan.'),
 ('Tell us your quantity and destination port. We will reply with price, specifications and a sample.','Indíquenos cantidad y puerto de destino. Le responderemos con precio, especificaciones y una muestra.','أخبرنا بالكمية وميناء الوصول، وسنرد عليك بالسعر والمواصفات وعينة.','수량과 도착항을 알려주시면 가격, 사양, 샘플 안내와 함께 답변드립니다.','Laat ons uw aantal en bestemmingshaven weten. We antwoorden met prijs, specificaties en een monster.'),
-('WhatsApp · [YOUR NUMBER]','WhatsApp · [YOUR NUMBER]','واتساب · [YOUR NUMBER]','WhatsApp · [YOUR NUMBER]','WhatsApp · [YOUR NUMBER]'),
+('WhatsApp · +91 93639 52388','WhatsApp · +91 93639 52388','واتساب · ‎+91 93639 52388','WhatsApp · +91 93639 52388','WhatsApp · +91 93639 52388'),
 ('Seyon Coir Products, Dharapuram, Tamil Nadu, India','Seyon Coir Products, Dharapuram, Tamil Nadu, India','Seyon Coir Products، دارابورام، تاميل نادو، الهند','Seyon Coir Products, 인도 타밀나두 다라푸람','Seyon Coir Products, Dharapuram, Tamil Nadu, India'),
 ('Name','Nombre','الاسم','이름','Naam'),
 ('Company','Empresa','الشركة','회사','Bedrijf'),
