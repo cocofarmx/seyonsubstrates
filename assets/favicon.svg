@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0E1A14"/><svg x="14" y="3" width="36" height="58" viewBox="-12 0 224 380">
+      <defs>
+        <linearGradient id="seyonGoldHero" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#F6E3A8"></stop>
+          <stop offset="0.45" stop-color="#D2AE62"></stop>
+          <stop offset="1" stop-color="#8C6A2E"></stop>
+        </linearGradient>
+        <linearGradient id="seyonBladeLight" x1="0" y1="0" x2="0.4" y2="1">
+          <stop offset="0" stop-color="#FFF1C4"></stop>
+          <stop offset="1" stop-color="#D9B66A"></stop>
+        </linearGradient>
+        <linearGradient id="seyonBladeDark" x1="0" y1="0" x2="0.4" y2="1">
+          <stop offset="0" stop-color="#D6B064"></stop>
+          <stop offset="1" stop-color="#7E5E26"></stop>
+        </linearGradient>
+        <linearGradient id="seyonShaft" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#7E5E26"></stop>
+          <stop offset="0.4" stop-color="#F6E3A8"></stop>
+          <stop offset="0.65" stop-color="#C9A158"></stop>
+          <stop offset="1" stop-color="#6E5020"></stop>
+        </linearGradient>
+        <radialGradient id="seyonNut" cx="0.38" cy="0.35" r="0.75">
+          <stop offset="0" stop-color="#B98A4C"></stop>
+          <stop offset="0.6" stop-color="#7A5226"></stop>
+          <stop offset="1" stop-color="#3E2810"></stop>
+        </radialGradient>
+        <radialGradient id="seyonGlow" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stop-color="#D2AE62" stop-opacity="0.22"></stop>
+          <stop offset="1" stop-color="#D2AE62" stop-opacity="0"></stop>
+        </radialGradient>
+      </defs>
+      <circle cx="100" cy="112" r="108" fill="url(#seyonGlow)"></circle>
+      <circle cx="100" cy="112" r="84" fill="none" stroke="#D2AE62" stroke-width="0.8" opacity="0.5"></circle>
+      <circle cx="100" cy="112" r="92" fill="none" stroke="#D2AE62" stroke-width="0.5" opacity="0.28"></circle>
+      <line x1="100.0" y1="15.0" x2="100.0" y2="9.0" stroke="#D2AE62" stroke-width="0.7" opacity="0.55"></line><line x1="110.1" y1="15.5" x2="110.5" y2="12.5" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="120.2" y1="17.1" x2="120.8" y2="14.2" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="130.0" y1="19.7" x2="130.9" y2="16.9" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="139.5" y1="23.4" x2="140.7" y2="20.6" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="148.5" y1="28.0" x2="151.5" y2="22.8" stroke="#D2AE62" stroke-width="0.7" opacity="0.55"></line><line x1="157.0" y1="33.5" x2="158.8" y2="31.1" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="164.9" y1="39.9" x2="166.9" y2="37.7" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="172.1" y1="47.1" x2="174.3" y2="45.1" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="178.5" y1="55.0" x2="180.9" y2="53.2" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="184.0" y1="63.5" x2="189.2" y2="60.5" stroke="#D2AE62" stroke-width="0.7" opacity="0.55"></line><line x1="188.6" y1="72.5" x2="191.4" y2="71.3" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="192.3" y1="82.0" x2="195.1" y2="81.1" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="194.9" y1="91.8" x2="197.8" y2="91.2" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="196.5" y1="101.9" x2="199.5" y2="101.5" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="197.0" y1="112.0" x2="203.0" y2="112.0" stroke="#D2AE62" stroke-width="0.7" opacity="0.55"></line><line x1="196.5" y1="122.1" x2="199.5" y2="122.5" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="194.9" y1="132.2" x2="197.8" y2="132.8" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="192.3" y1="142.0" x2="195.1" y2="142.9" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="188.6" y1="151.5" x2="191.4" y2="152.7" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="184.0" y1="160.5" x2="189.2" y2="163.5" stroke="#D2AE62" stroke-width="0.7" opacity="0.55"></line><line x1="178.5" y1="169.0" x2="180.9" y2="170.8" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="172.1" y1="176.9" x2="174.3" y2="178.9" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="164.9" y1="184.1" x2="166.9" y2="186.3" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="157.0" y1="190.5" x2="158.8" y2="192.9" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="148.5" y1="196.0" x2="151.5" y2="201.2" stroke="#D2AE62" stroke-width="0.7" opacity="0.55"></line><line x1="139.5" y1="200.6" x2="140.7" y2="203.4" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="130.0" y1="204.3" x2="130.9" y2="207.1" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="120.2" y1="206.9" x2="120.8" y2="209.8" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="110.1" y1="208.5" x2="110.5" y2="211.5" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="100.0" y1="209.0" x2="100.0" y2="215.0" stroke="#D2AE62" stroke-width="0.7" opacity="0.55"></line><line x1="89.9" y1="208.5" x2="89.5" y2="211.5" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="79.8" y1="206.9" x2="79.2" y2="209.8" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="70.0" y1="204.3" x2="69.1" y2="207.1" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="60.5" y1="200.6" x2="59.3" y2="203.4" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="51.5" y1="196.0" x2="48.5" y2="201.2" stroke="#D2AE62" stroke-width="0.7" opacity="0.55"></line><line x1="43.0" y1="190.5" x2="41.2" y2="192.9" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="35.1" y1="184.1" x2="33.1" y2="186.3" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="27.9" y1="176.9" x2="25.7" y2="178.9" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="21.5" y1="169.0" x2="19.1" y2="170.8" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="16.0" y1="160.5" x2="10.8" y2="163.5" stroke="#D2AE62" stroke-width="0.7" opacity="0.55"></line><line x1="11.4" y1="151.5" x2="8.6" y2="152.7" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="7.7" y1="142.0" x2="4.9" y2="142.9" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="5.1" y1="132.2" x2="2.2" y2="132.8" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="3.5" y1="122.1" x2="0.5" y2="122.5" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="3.0" y1="112.0" x2="-3.0" y2="112.0" stroke="#D2AE62" stroke-width="0.7" opacity="0.55"></line><line x1="3.5" y1="101.9" x2="0.5" y2="101.5" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="5.1" y1="91.8" x2="2.2" y2="91.2" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="7.7" y1="82.0" x2="4.9" y2="81.1" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="11.4" y1="72.5" x2="8.6" y2="71.3" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="16.0" y1="63.5" x2="10.8" y2="60.5" stroke="#D2AE62" stroke-width="0.7" opacity="0.55"></line><line x1="21.5" y1="55.0" x2="19.1" y2="53.2" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="27.9" y1="47.1" x2="25.7" y2="45.1" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="35.1" y1="39.9" x2="33.1" y2="37.7" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="43.0" y1="33.5" x2="41.2" y2="31.1" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="51.5" y1="28.0" x2="48.5" y2="22.8" stroke="#D2AE62" stroke-width="0.7" opacity="0.55"></line><line x1="60.5" y1="23.4" x2="59.3" y2="20.6" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="70.0" y1="19.7" x2="69.1" y2="16.9" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="79.8" y1="17.1" x2="79.2" y2="14.2" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line><line x1="89.9" y1="15.5" x2="89.5" y2="12.5" stroke="#D2AE62" stroke-width="0.7" opacity="0.3"></line>
+      <path d="M100 10 C88 40 62 78 60 112 C58 140 78 160 96 166 L100 172 Z" fill="url(#seyonBladeLight)"></path>
+      <path d="M100 10 C112 40 138 78 140 112 C142 140 122 160 104 166 L100 172 Z" fill="url(#seyonBladeDark)"></path>
+      <path d="M100 34 C109 60 126 87 127 112 C128 133 116 148 100 153 C84 148 72 133 73 112 C74 87 91 60 100 34 Z" fill="none" stroke="#0E1A14" stroke-width="1.3" opacity="0.85"></path>
+      <path d="M100 14 L100 124" stroke="#FFF6D8" stroke-width="0.9" opacity="0.75"></path>
+      <path d="M100 126 C105 133 105 140 100 146 C95 140 95 133 100 126 Z" fill="#0E1A14"></path>
+      <circle cx="100" cy="137" r="2.2" fill="#F6E3A8"></circle>
+      <path d="M100 168 L104.5 173 L100 178 L95.5 173 Z" fill="url(#seyonGoldHero)"></path>
+      <rect x="87" y="178" width="26" height="4" rx="2" fill="url(#seyonShaft)"></rect>
+      <ellipse cx="100" cy="208" rx="22" ry="24" fill="url(#seyonNut)" stroke="url(#seyonGoldHero)" stroke-width="1.8"></ellipse>
+      <path d="M81 202 Q100 196 119 202 M79 212 Q100 206 121 212 M82 222 Q100 216 118 222" stroke="#E2C47F" stroke-width="0.8" fill="none" opacity="0.35"></path>
+      <circle cx="94" cy="194" r="2.6" fill="#0E1A14" stroke="#E2C47F" stroke-width="0.8"></circle>
+      <circle cx="106" cy="194" r="2.6" fill="#0E1A14" stroke="#E2C47F" stroke-width="0.8"></circle>
+      <circle cx="100" cy="201" r="2.6" fill="#0E1A14" stroke="#E2C47F" stroke-width="0.8"></circle>
+      <rect x="87" y="234" width="26" height="4" rx="2" fill="url(#seyonShaft)"></rect>
+      <rect x="92" y="239" width="16" height="3" rx="1.5" fill="url(#seyonShaft)"></rect>
+      <path d="M96.5 242 L103.5 242 L102 350 L98 350 Z" fill="url(#seyonShaft)"></path>
+      <circle cx="100" cy="354" r="4.2" fill="url(#seyonGoldHero)"></circle>
+      <path d="M98 357 L100 374 L102 357 Z" fill="#8C6A2E"></path>
+    </svg></svg>
