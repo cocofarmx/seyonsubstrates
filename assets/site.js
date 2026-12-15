@@ -69,7 +69,7 @@
     var gl = false;
     try { var c = document.createElement('canvas'); gl = !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) {}
     if (gl) {
-      var go = function () { import('/assets/hero3d.js').then(function (m) { m.start(hero); }).catch(function () {}); };
+      var go = function () { import('/assets/hero3d.js?v=42323f1b').then(function (m) { m.start(hero); }).catch(function () {}); };
       if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 1500 }); else setTimeout(go, 300);
     }
   }
