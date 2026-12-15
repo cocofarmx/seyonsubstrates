@@ -79,6 +79,14 @@ def alternates(s):
 def main(cmd):
     en_path = ROOT / 'index.html'
     src = alternates(en_path.read_text())
+    # cache-bust: point every page at the current versions of the scripts
+    import hashlib
+    site_js = ROOT / 'assets' / 'site.js'
+    h3 = hashlib.sha1((ROOT / 'assets' / 'hero3d.js').read_bytes()).hexdigest()[:8]
+    js = re.sub(r"/assets/hero3d\.js(\?v=[0-9a-f]+)?'", f"/assets/hero3d.js?v={h3}'", site_js.read_text())
+    site_js.write_text(js)
+    hs = hashlib.sha1(js.encode()).hexdigest()[:8]
+    src = re.sub(r'/assets/site\.js(\?v=[0-9a-f]+)?"', f'/assets/site.js?v={hs}"', src)
     if cmd == 'extract':
         (ROOT / 'i18n' / 'strings.json').write_text(json.dumps(strings(src), ensure_ascii=False, indent=1))
         print(len(strings(src)), 'strings'); return
